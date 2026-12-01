@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Last Sorry ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg,#ffd5e5,#e7d9ff,#ffe6d5);
+    color: #713d5b;
+    overflow-x: hidden;
+    text-align: center;
+}
+
+section {
+    min-height: 100vh;
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.card {
+    width: 95%;
+    max-width: 600px;
+    padding: 40px 25px;
+    background: rgba(255,255,255,.82);
+    border-radius: 35px;
+    box-shadow: 0 15px 60px #c58eae55;
+    backdrop-filter: blur(12px);
+    animation: appear 1.2s ease;
+    position: relative;
+    z-index: 2;
+}
+
+@keyframes appear {
+    from {opacity:0;transform:translateY(40px);}
+    to {opacity:1;transform:translateY(0);}
+}
+
+h1 {
+    color: #e84d83;
+    font-size: clamp(28px,6vw,42px);
+    margin: 20px 0;
+}
+
+h2 {
+    color: #e84d83;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 2;
+    font-size: 17px;
+}
+
+.teddy {
+    font-size: 115px;
+    animation: teddy 2s infinite;
+}
+
+@keyframes teddy {
+    0%,100% {transform:translateY(0) rotate(-5deg);}
+    50% {transform:translateY(-18px) rotate(5deg);}
+}
+
+.heart {
+    position: fixed;
+    bottom: -50px;
+    pointer-events: none;
+    animation: float 7s linear forwards;
+    z-index: 5;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+.btn {
+    border: none;
+    padding: 15px 35px;
+    border-radius: 40px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 12px;
+    transition: .3s;
+}
+
+.yes {
+    background: #f45d91;
+    color: white;
+    box-shadow: 0 5px 20px #f45d9180;
+}
+
+.yes:hover {
+    transform: scale(1.12);
+}
+
+.no {
+    background: #ddd;
+    color: #555;
+}
+
+.message {
+    background: #fff0f5;
+    border-radius: 25px;
+    padding: 30px;
+    margin-top: 25px;
+    line-height: 2;
+    text-align: left;
+}
+
+.flower {
+    font-size: 35px;
+    margin: 10px;
+    animation: flower 3s infinite alternate;
+}
+
+@keyframes flower {
+    to {transform:rotate(20deg) scale(1.2);}
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.gallery div {
+    background: #ffe1ed;
+    padding: 30px 10px;
+    border-radius: 20px;
+    font-size: 40px;
+}
+
+.gallery p {
+    font-size: 14px;
+}
+
+.music {
+    position: fixed;
+    right: 18px;
+    top: 18px;
+    z-index: 10;
+    background: #ec6d9a;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 17px;
+    cursor: pointer;
+}
+
+#success {
+    display: none;
+    margin-top: 30px;
+    animation: appear 1s;
+}
+
+#success h2 {
+    font-size: 30px;
+}
+
+footer {
+    padding: 30px;
+    color: #a76c8b;
+}
+
+@media(max-width:480px) {
+    .card {padding:30px 18px;}
+    p {font-size:15px;}
+}
+</style>
+</head>
+
+<body>
+
+<button class="music" onclick="toggleMusic()" id="musicBtn">
+🎵 Music OFF
+</button>
+
+<audio id="music" loop>
+<!-- Add your own royalty-free MP3 file here -->
+<source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- SECTION 1 -->
+<section>
+<div class="card">
+
+<div class="teddy" id="teddy">🧸</div>
+
+<h1>Hey You... 🥺❤️</h1>
+
+<p>
+I have something important to tell you.<br>
+Please read this till the end...
+</p>
+
+<div class="flower">🌸 🌷 🌸</div>
+
+<p>Scroll down, please! 💗</p>
+
+</div>
+</section>
+
+<!-- SECTION 2 -->
+<section>
+<div class="card">
+
+<h1>I'm Really Sorry! 💔</h1>
+
+<div class="teddy">🥺🧸</div>
+
+<p>
+I know sometimes my words or actions
+may hurt you.
+<br><br>
+Maybe I made a mistake.
+Maybe I couldn't understand your *******.
+<br><br>
+But believe me, hurting you was never
+my intention.
+</p>
+
+</div>
+</section>
+
+<!-- SECTION 3 -->
+<section>
+<div class="card">
+
+<h1>A Little Letter For You 💌</h1>
+
+<div class="message">
+Dear Zebin,
+
+<br><br>
+
+I don't know how to express everything
+perfectly.
+
+But I want you to know that I am truly sorry.
+
+
+I cannot promise to be perfect,
+but I can promise to learn from my mistakes.
+
+
+<br><br>
+
+With lots of  apologies,
+
+<br>
+<strong>Someone who is truly sorry ❤️</strong>
+</div>
+
+</div>
+</section>
+
+<!-- SECTION 4 -->
+<section>
+<div class="card">
+
+<h1>Some Little Happiness 🌷</h1>
+
+<p>
+Life is beautiful because of little things.
+Here are some cute reminders!
+</p>
+
+<div class="gallery">
+<div>🌸<p>Beautiful moments</p></div>
+<div>🧸<p>Little happiness</p></div>
+<div>💗<p>Sweet feelings</p></div>
+<div>🌈<p>New beginnings</p></div>
+<div>🦋<p>Positive vibes</p></div>
+<div>🌹<p>Special memories</p></div>
+</div>
+
+</div>
+</section>
+
+<!-- SECTION 5 -->
+<section>
+<div class="card">
+
+<div class="teddy">🥹💐</div>
+
+<h1>Can You Forgive Me? ❤️</h1>
+
+<p>
+I am really sorry.
+Can we make things better?
+<br>
+Will you forgive me?
+</p>
+
+<div style="margin-top:30px;min-height:80px;">
+
+<button class="btn yes" onclick="forgive()">
+YES ❤️
+</button>
+
+<button class="btn no" id="no">
+NO 😤
+</button>
+
+</div>
+
+<div id="success">
+<h2>YAAAAAY! 🥰</h2>
+
+<div style="font-size:85px">
+🐻💐💖
+</div>
+
+<p>
+Thank you for giving me a chance!<br>
+Sending you lots of hugs and flowers.<br>
+You deserve happiness always! ❤️
+</p>
+
+<h1>I'M SO HAPPY! 💗</h1>
+</div>
+
+</div>
+</section>
+
+<footer>
+Made with endless apologies ❤️
+<br>
+A little website, with a big sorry. 🧸
+</footer>
+
+<script>
+
+// Floating hearts and flowers
+function createHeart() {
+    const h = document.createElement("div");
+    h.className = "heart";
+
+    const emojis = ["❤️","💗","💕","🌸","🌷","💖","🦋"];
+    h.innerText = emojis[Math.floor(Math.random()*emojis.length)];
+
+    h.style.left = Math.random()*100 + "vw";
+    h.style.fontSize = (18+Math.random()*25)+"px";
+    h.style.animationDuration = (4+Math.random()*5)+"s";
+
+    document.body.appendChild(h);
+
+    setTimeout(()=>h.remove(),9000);
+}
+
+setInterval(createHeart,450);
+
+
+// NO button escape
+const no = document.getElementById("no");
+
+function moveNo() {
+    no.style.position = "fixed";
+
+    const x = Math.random() *
+        (window.innerWidth-no.offsetWidth-20);
+
+    const y = Math.random() *
+        (window.innerHeight-no.offsetHeight-20);
+
+    no.style.left = Math.max(10,x)+"px";
+    no.style.top = Math.max(10,y)+"px";
+}
+
+no.addEventListener("mouseenter",moveNo);
+
+no.addEventListener("touchstart",function(e){
+    e.preventDefault();
+    moveNo();
+});
+
+no.addEventListener("click",function(e){
+    e.preventDefault();
+    moveNo();
+});
+
+
+// YES button surprise
+function forgive() {
+
+    document.getElementById("success").style.display="block";
+
+    document.getElementById("teddy").innerHTML="🥰";
+
+    document.querySelector(".yes").style.display="none";
+    no.style.display="none";
+
+    for(let i=0;i<70;i++){
+        setTimeout(createHeart,i*40);
+    }
+
+    document.getElementById("success").scrollIntoView({
+        behavior:"smooth",
+        block:"center"
+    });
+}
+
+
+// Music button
+let playing = false;
+
+function toggleMusic() {
+
+    const music = document.getElementById("music");
+    const btn = document.getElementById("musicBtn");
+
+    if(!playing) {
+        music.play().then(()=>{
+            playing=true;
+            btn.innerText="🎵 Music ON";
+        }).catch(()=>{
+            alert("Please add a music.mp3 file in the same folder!");
+        });
+    } else {
+        music.pause();
+        playing=false;
+        btn.innerText="🎵 Music OFF";
+    }
+}
+
+</script>
+
+</body>
+</html>
